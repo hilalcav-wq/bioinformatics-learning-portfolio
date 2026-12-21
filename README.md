@@ -28,14 +28,34 @@ My goal is to develop practical skills in:
 | 07-projects | Practical bioinformatics projects |
 | 08-reports | Analysis reports and documentation |
 
+
 ## Current Progress
 
+### Completed – Python Fundamentals (Lessons 1–5)
+
 - Python variables and data types
-- DNA nucleotide counting
-- GC Content calculation
-- Python lists and indexing
-- For loops
-- Multiple DNA sequence analysis
+- String operations and DNA sequence manipulation
+- DNA nucleotide counting (A, T, G, C)
+- GC Content and AT Content calculation
+- Python lists, indexing and append()
+- For loops and multiple DNA sequence analysis
+- Python dictionaries and sample metadata management
+- Conditional statements (if, elif, else)
+- GC Content classification
+- Basic DNA sequence analysis reports
+
+### Currently Learning
+
+- Python Functions
+- Reusable code for biological sequence analysis
+
+### Upcoming Topics
+
+- File handling in Python
+- FASTA sequence processing
+- Rosalind bioinformatics problems
+- Biopython
+- NGS data analysis (DNA-seq and RNA-seq)
 
 ## Future Goals
 
