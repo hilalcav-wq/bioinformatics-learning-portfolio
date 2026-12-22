@@ -33,7 +33,7 @@ My goal is to develop practical skills in:
 
 ### Module 1 – Python Fundamentals
 
-Completed Lessons 1–7:
+Completed Lessons 1–8:
 
 1. Python Basics and Variables
 2. DNA Analysis and GC Content
@@ -42,6 +42,7 @@ Completed Lessons 1–7:
 5. Conditional Statements and GC Classification
 6. Functions and DNA Analysis
 7. File Handling and Automated Report Generation
+8. DNA Sequence Validation and Error Prevention
 
 ### Practical Skills Developed
 
@@ -53,11 +54,14 @@ Completed Lessons 1–7:
 - GC content classification
 - Reusable Python functions
 - Reading and writing biological data files
-- Generating DNA analysis reports
+- Automated report generation
+- DNA sequence validation
+- Invalid nucleotide detection
+- Basic data quality control
 
 ### Next Step
 
-Python Fundamentals – Lesson 8
+Python Fundamentals – Lesson 9
 
 ### Upcoming Topics
 
