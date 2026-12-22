@@ -31,23 +31,33 @@ My goal is to develop practical skills in:
 
 ## Current Progress
 
-### Completed – Python Fundamentals (Lessons 1–5)
+### Module 1 – Python Fundamentals
 
-- Python variables and data types
-- String operations and DNA sequence manipulation
-- DNA nucleotide counting (A, T, G, C)
-- GC Content and AT Content calculation
-- Python lists, indexing and append()
-- For loops and multiple DNA sequence analysis
-- Python dictionaries and sample metadata management
-- Conditional statements (if, elif, else)
-- GC Content classification
-- Basic DNA sequence analysis reports
+Completed Lessons 1–7:
 
-### Currently Learning
+1. Python Basics and Variables
+2. DNA Analysis and GC Content
+3. Lists and For Loops
+4. Dictionaries and Sample Metadata
+5. Conditional Statements and GC Classification
+6. Functions and DNA Analysis
+7. File Handling and Automated Report Generation
 
-- Python Functions
-- Reusable code for biological sequence analysis
+### Practical Skills Developed
+
+- DNA sequence processing
+- Nucleotide counting (A, T, G, C)
+- GC and AT content calculation
+- Multiple DNA sequence analysis
+- Sample metadata management
+- GC content classification
+- Reusable Python functions
+- Reading and writing biological data files
+- Generating DNA analysis reports
+
+### Next Step
+
+Python Fundamentals – Lesson 8
 
 ### Upcoming Topics
 
