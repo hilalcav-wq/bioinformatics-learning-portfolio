@@ -33,7 +33,7 @@ My goal is to develop practical skills in:
 
 ### Module 1 – Python Fundamentals
 
-Completed Lessons 1–8:
+Completed Lessons 1–9:
 
 1. Python Basics and Variables
 2. DNA Analysis and GC Content
@@ -43,6 +43,7 @@ Completed Lessons 1–8:
 6. Functions and DNA Analysis
 7. File Handling and Automated Report Generation
 8. DNA Sequence Validation and Error Prevention
+9. DNA Reverse Complement Analysis
 
 ### Practical Skills Developed
 
@@ -58,10 +59,12 @@ Completed Lessons 1–8:
 - DNA sequence validation
 - Invalid nucleotide detection
 - Basic data quality control
+- DNA complement and reverse complement analysis
+- DNA sequence manipulation
 
 ### Next Step
 
-Python Fundamentals – Lesson 9
+Python Fundamentals – Lesson 10
 
 ### Upcoming Topics
 
