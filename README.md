@@ -44,6 +44,12 @@ Completed Lessons 1–9:
 7. File Handling and Automated Report Generation
 8. DNA Sequence Validation and Error Prevention
 9. DNA Reverse Complement Analysis
+10. RNA sequence analysis and DNA-to-RNA transcription
+- DNA to RNA transcription (T → U)
+- Multiple RNA sequence processing
+- RNA sequence validation
+- RNA GC content calculation
+
 
 ### Practical Skills Developed
 
