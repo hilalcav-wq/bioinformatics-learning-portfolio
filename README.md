@@ -110,5 +110,7 @@ Completed Lessons 1–9:
 - Reverse complement
 - Python functions
 - String slicing
+
+
 This repository documents my continuous learning journey in bioinformatics and computational genomics.
 
