@@ -57,8 +57,6 @@ Completed Lessons 1–9:
 - Invalid RNA and Incomplete Codon Handling
 - Protein Sequence Generation
 
-
-
 ### Practical Skills Developed
 
 - DNA sequence processing
@@ -108,6 +106,9 @@ Completed Lessons 1–9:
 - Python string methods
 - Functions and sequence manipulation
 - Solving computational biology problems
-
+- DNA complementary base pairing
+- Reverse complement
+- Python functions
+- String slicing
 This repository documents my continuous learning journey in bioinformatics and computational genomics.
 
