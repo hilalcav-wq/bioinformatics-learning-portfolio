@@ -73,6 +73,11 @@ Completed Lessons 1–9:
 - Basic data quality control
 - DNA complement and reverse complement analysis
 - DNA sequence manipulation
+- Fibonacci sequence
+- Recurrence relations
+- Population modeling
+- Python functions and loops
+- Mathematical algorithms
 
 
 ### Upcoming Topics
@@ -99,6 +104,7 @@ Completed Lessons 1–9:
 | DNA | Counting DNA Nucleotides | Accepted |
 | RNA | Transcribing DNA into RNA | Accepted |
 | 03 | REVC | Reverse Complement | Accepted |
+| 04 | FIB | Rabbits and Recurrence Relations | Accepted |
 
 **Skills practiced:**
 - DNA nucleotide counting with Python
