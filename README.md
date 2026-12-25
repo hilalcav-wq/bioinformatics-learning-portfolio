@@ -92,4 +92,21 @@ Completed Lessons 1–9:
 - Build reproducible bioinformatics projects.
 - Document my learning progress and projects.
 
+## Rosalind Problem Solving
+
+### Bioinformatics Stronghold
+
+| Problem | Topic | Status |
+|---|---|---|
+| DNA | Counting DNA Nucleotides | Accepted |
+| RNA | Transcribing DNA into RNA | Accepted |
+
+**Skills practiced:**
+- DNA nucleotide counting with Python
+- DNA to RNA transcription
+- Python string methods
+- Functions and sequence manipulation
+- Solving computational biology problems
+
 This repository documents my continuous learning journey in bioinformatics and computational genomics.
+
