@@ -100,6 +100,7 @@ Completed Lessons 1–9:
 |---|---|---|
 | DNA | Counting DNA Nucleotides | Accepted |
 | RNA | Transcribing DNA into RNA | Accepted |
+| 03 | REVC | Reverse Complement | Accepted |
 
 **Skills practiced:**
 - DNA nucleotide counting with Python
