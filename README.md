@@ -49,6 +49,14 @@ Completed Lessons 1–9:
 - Multiple RNA sequence processing
 - RNA sequence validation
 - RNA GC content calculation
+11: Protein Translation (RNA → Protein)
+- Genetic Code and 64 Codons
+- Codon to Amino Acid Mapping
+- RNA Translation using Python
+- Stop Codon Detection
+- Invalid RNA and Incomplete Codon Handling
+- Protein Sequence Generation
+
 
 
 ### Practical Skills Developed
@@ -68,9 +76,6 @@ Completed Lessons 1–9:
 - DNA complement and reverse complement analysis
 - DNA sequence manipulation
 
-### Next Step
-
-Python Fundamentals – Lesson 10
 
 ### Upcoming Topics
 
