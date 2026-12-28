@@ -1,3 +1,5 @@
+%%writefile rosalind_07_prot.py
+
 # Rosalind PROT - Translating RNA into Protein
 
 codon_table = {
@@ -5,17 +7,14 @@ codon_table = {
     "UCU": "S", "UCC": "S", "UCA": "S", "UCG": "S",
     "UAU": "Y", "UAC": "Y", "UAA": "Stop", "UAG": "Stop",
     "UGU": "C", "UGC": "C", "UGA": "Stop", "UGG": "W",
-
     "CUU": "L", "CUC": "L", "CUA": "L", "CUG": "L",
     "CCU": "P", "CCC": "P", "CCA": "P", "CCG": "P",
     "CAU": "H", "CAC": "H", "CAA": "Q", "CAG": "Q",
     "CGU": "R", "CGC": "R", "CGA": "R", "CGG": "R",
-
     "AUU": "I", "AUC": "I", "AUA": "I", "AUG": "M",
     "ACU": "T", "ACC": "T", "ACA": "T", "ACG": "T",
     "AAU": "N", "AAC": "N", "AAA": "K", "AAG": "K",
     "AGU": "S", "AGC": "S", "AGA": "R", "AGG": "R",
-
     "GUU": "V", "GUC": "V", "GUA": "V", "GUG": "V",
     "GCU": "A", "GCC": "A", "GCA": "A", "GCG": "A",
     "GAU": "D", "GAC": "D", "GAA": "E", "GAG": "E",
@@ -47,10 +46,10 @@ def translate_rna(rna, codon_table):
     return protein
 
 
-# Example
-rna = "AUGUUUCCU"
-protein = translate_rna(rna, codon_table)
+if __name__ == "__main__":
+    rna = "AUGUUUCCU"
+    protein = translate_rna(rna, codon_table)
 
-print("RNA:", rna)
-print("Protein:", protein)
-print("Protein length:", len(protein))
+    print("RNA:", rna)
+    print("Protein:", protein)
+    print("Protein length:", len(protein))
