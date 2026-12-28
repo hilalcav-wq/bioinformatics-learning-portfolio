@@ -105,6 +105,7 @@ Completed Lessons 1–9:
 | RNA | Transcribing DNA into RNA | Accepted |
 | 03 | REVC | Reverse Complement | Accepted |
 | 04 | FIB | Rabbits and Recurrence Relations | Accepted |
+| 5 | GC – Computing GC Content | FASTA parsing, GC content calculation, dictionaries, max() | Accepted |
 
 **Skills practiced:**
 - DNA nucleotide counting with Python
