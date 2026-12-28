@@ -109,6 +109,7 @@ Completed Lessons 1–9:
 | 06 | HAMM – Counting Point Mutations | Hamming Distance, DNA comparison, loops, validation | Solved |
 | 07 | PROT – Translating RNA into Protein | RNA translation, codon table, amino acids, dictionaries, functions | Solved |
 | 08 | SUBS – Finding a Motif in DNA | Motif searching, string slicing, overlapping matches, indexing, functions | Solved |
+| 09 | IPRB – Mendel's First Law | Mendelian genetics, probability, genotype combinations, functions | Solved |
 
 **Skills practiced:**
 - DNA nucleotide counting with Python
