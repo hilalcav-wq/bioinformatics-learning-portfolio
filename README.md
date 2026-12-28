@@ -107,7 +107,7 @@ Completed Lessons 1–9:
 | 04 | FIB | Rabbits and Recurrence Relations | Accepted |
 | 5 | GC – Computing GC Content | FASTA parsing, GC content calculation, dictionaries, max() | Accepted |
 | 06 | HAMM – Counting Point Mutations | Hamming Distance, DNA comparison, loops, validation | Solved |
-
+| 07 | PROT – Translating RNA into Protein | RNA translation, codon table, amino acids, dictionaries, functions | Solved |
 
 **Skills practiced:**
 - DNA nucleotide counting with Python
