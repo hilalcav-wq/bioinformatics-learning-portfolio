@@ -106,6 +106,8 @@ Completed Lessons 1–9:
 | 03 | REVC | Reverse Complement | Accepted |
 | 04 | FIB | Rabbits and Recurrence Relations | Accepted |
 | 5 | GC – Computing GC Content | FASTA parsing, GC content calculation, dictionaries, max() | Accepted |
+| 06 | HAMM – Counting Point Mutations | Hamming Distance, DNA comparison, loops, validation | Solved |
+
 
 **Skills practiced:**
 - DNA nucleotide counting with Python
