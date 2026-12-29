@@ -112,6 +112,7 @@ Completed Lessons 1–9:
 | 09 | IPRB – Mendel's First Law | Mendelian genetics, probability, genotype combinations, functions | Solved |
 | 10 | LIA – Independent Alleles | Mendelian genetics, binomial probability, combinations, loops | Solved |
 | 11 | IEV – Calculating Expected Offspring | Mendelian genetics, expected value, probability, lists, loops | Solved |
+| 12 | FIBD – Mortal Fibonacci Rabbits | Age groups, population modeling, dynamic programming, lists, loops | Solved |
 
 **Skills practiced:**
 - DNA nucleotide counting with Python
