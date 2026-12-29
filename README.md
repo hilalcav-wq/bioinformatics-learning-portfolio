@@ -111,6 +111,7 @@ Completed Lessons 1–9:
 | 08 | SUBS – Finding a Motif in DNA | Motif searching, string slicing, overlapping matches, indexing, functions | Solved |
 | 09 | IPRB – Mendel's First Law | Mendelian genetics, probability, genotype combinations, functions | Solved |
 | 10 | LIA – Independent Alleles | Mendelian genetics, binomial probability, combinations, loops | Solved |
+| 11 | IEV – Calculating Expected Offspring | Mendelian genetics, expected value, probability, lists, loops | Solved |
 
 **Skills practiced:**
 - DNA nucleotide counting with Python
