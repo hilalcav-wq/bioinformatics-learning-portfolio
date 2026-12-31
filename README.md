@@ -115,6 +115,8 @@ Completed Lessons 1–9:
 | 12 | FIBD – Mortal Fibonacci Rabbits | Age groups, population modeling, dynamic programming, lists, loops | Solved |
 | 13 | GRPH – Overlap Graphs | FASTA parsing, prefix/suffix, string slicing, nested loops, directed graphs | Solved |
 | 14 | CONS – Consensus and Profile | FASTA Parsing, Profile Matrix, Consensus Sequence, Nucleotide Counting | Solved |
+| 15 | PROB – Introduction to Random Strings | GC-content, Probability, Logarithms, Dictionaries, Loops | Solved |
+
 
 
 **Skills practiced:**
