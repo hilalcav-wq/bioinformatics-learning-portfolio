@@ -114,6 +114,8 @@ Completed Lessons 1–9:
 | 11 | IEV – Calculating Expected Offspring | Mendelian genetics, expected value, probability, lists, loops | Solved |
 | 12 | FIBD – Mortal Fibonacci Rabbits | Age groups, population modeling, dynamic programming, lists, loops | Solved |
 | 13 | GRPH – Overlap Graphs | FASTA parsing, prefix/suffix, string slicing, nested loops, directed graphs | Solved |
+| 14 | CONS – Consensus and Profile | FASTA Parsing, Profile Matrix, Consensus Sequence, Nucleotide Counting | Solved |
+
 
 **Skills practiced:**
 - DNA nucleotide counting with Python
